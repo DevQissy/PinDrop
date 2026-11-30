@@ -1,0 +1,98 @@
+
+# Local configuration and secrets
+local.properties
+.env
+.env.*
+secrets.properties
+key.properties
+keystore.properties
+*.jks
+*.keystore
+*.p12
+*.pfx
+
+# Android Studio
+.idea/
+*.iml
+captures/
+.navigation/
+
+# Gradle
+.gradle/
+**/build/
+build/
+
+# Android build outputs
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Native build files
+.externalNativeBuild/
+.cxx/
+*.so.debug
+
+# Kotlin
+.kotlin/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python, if used for helper scripts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+google-services.json
+google-services.json.*
+serviceAccountKey.json
+*.pem
+!debug.pem
+!.env.example
+
+*.aar
+*.apks
+*.apkm
+*.xapk
+*.class
+output.json
+release/
+debug/
+!src/**/release/
+!src/**/debug/
+
+gradle-app.setting
+!gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.jar
+!gradle-wrapper.properties
+!gradle/wrapper/gradle-wrapper.properties
+
+*.ipr
+*.iws
+out/
+
+*.kotlin_module
+
+*.swo
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
+
+*.orig
+*.rej
+
+freeline/
+freeline_project_description.json
+
+.workbuddy-ai/
